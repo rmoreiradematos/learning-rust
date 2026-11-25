@@ -1,10 +1,9 @@
 [package]
-name = "m01-dupfind"
+name = "d001-dupfind-listar"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-sha2 = "0.11.2"
 walkdir = "2.5.1"
 
 [dev-dependencies]

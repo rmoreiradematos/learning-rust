@@ -1,30 +1,29 @@
 # learning-rust
 
-Rust do básico ao avançado: cada módulo é uma ferramenta que resolve algo real no meu computador. Os testes vêm escritos e falhando. O módulo só termina com o CI verde (`fmt`, `clippy -D warnings` e testes).
+120 dias de Rust, um dia por pasta. Cada dia é um crate independente em `days/`, com testes escritos antes do código e uma entrega que roda de verdade. Do básico a backend de baixo nível (streaming, redes, armazenamento) e sistemas.
 
-Este repositório também é o meu diário do desafio de 120 dias de código. A parte de Web3 (Solana/Anchor) fica em outro repo, a partir do módulo 7.
+O CI roda `fmt`, `clippy -D warnings` e testes em todo push.
+
+## Como rodar um dia
+
+```sh
+cargo test -p d001-dupfind-listar        # testes do dia
+cargo test -p d001-dupfind-listar t03    # um teste só
+cargo run  -p d001-dupfind-listar -- ~/Downloads
+```
 
 ## Trilha
 
-| # | Projeto | Conceitos | Status |
-| --- | --- | --- | --- |
-| 01 | [`dupfind`](m01-dupfind): acha arquivos duplicados | Ownership, borrow, `Result`, `HashMap`, I/O em blocos | Em andamento |
-| 02 | `diskdu`: o que ocupa meu disco | Structs, enums, traits, CLI com `clap`, `thiserror` | — |
-| 03 | `logscan`: filtro de logs sem cópia | Iteradores, closures, lifetimes | — |
-| 04 | `dupfind` paralelo + benchmark | Threads, `rayon`, channels, `Send`/`Sync` | — |
-| 05 | `pricesvc`: serviço HTTP com cache | `tokio`, `axum`, timeouts, `tracing`, testes async | — |
-| 06 | `procwatch`: monitor de processos | Profiling, alocação, noções de `unsafe` | — |
+| Fase | Dias | Projetos |
+| --- | --- | --- |
+| 1. Fundamentos | 1–14 | `dupfind`, `diskdu`, `logscan`, `dupfind` paralelo |
+| 2. Backend de baixo nível | 15–40 | chat TCP, HTTP na mão, ingestão em streaming com backpressure, rate limit, serviço `axum` |
+| 3. Sistemas de dados | 41–65 | KV store com log, cache LRU, fila estilo Kafka, gRPC, otimização com profiler |
+| 4. Web3 | 66–95 | em [`rust-web3`](#): cofre, escrow, leilão, indexador on-chain |
+| 5. Capstone | 96–120 | sistema completo + contribuição open source |
 
-## Como rodar
+## Track dos 120 dias
 
-```sh
-cargo test -p m01-dupfind          # testes de um módulo
-cargo test -p m01-dupfind t03      # um teste só
-cargo run -p m01-dupfind -- ~/Downloads
-```
-
-## Diário dos 120 dias
-
-| Dia | Data | O que fiz | Erros de compilador que apareceram |
-| --- | --- | --- | --- |
-| 1 | | | |
+| Dia | Data | Pasta | Conceito | Testes | Status |
+| --- | --- | --- | --- | --- | --- |
+| 001 | | [`d001-dupfind-listar`](days/d001-dupfind-listar) | Ownership, borrow, `Result` | 0/5 | Em andamento |
