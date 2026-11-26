@@ -1,0 +1,1081 @@
+# Currículo e progresso dos 120 dias. Lido e atualizado pela CLI `trilha`.
+
+[[dia]]
+n = 1
+bloco = "Fundamentos"
+titulo = "dupfind: listar e agrupar por tamanho"
+conceitos = "Ownership, borrow, Result e ?"
+pasta = "days/d001-dupfind-listar"
+status = "em andamento"
+data = ""
+
+[[dia]]
+n = 2
+bloco = "Fundamentos"
+titulo = "dupfind: hash SHA-256 em streaming"
+conceitos = "I/O em blocos, buffers, crates"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 3
+bloco = "Fundamentos"
+titulo = "dupfind: CLI final com relatório"
+conceitos = "Argumentos, exit codes, stderr"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 4
+bloco = "Fundamentos"
+titulo = "diskdu: tamanho por pasta"
+conceitos = "Recursão, structs, métodos"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 5
+bloco = "Fundamentos"
+titulo = "diskdu: top N e tamanhos legíveis"
+conceitos = "Traits (Display), ordenação"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 6
+bloco = "Fundamentos"
+titulo = "diskdu: CLI com clap e erros tipados"
+conceitos = "clap, thiserror vs anyhow"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 7
+bloco = "Fundamentos"
+titulo = "tarefas: to-do que grava em JSON"
+conceitos = "serde, leitura e escrita de arquivo"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 8
+bloco = "Fundamentos"
+titulo = "tarefas: estados com enum"
+conceitos = "Enums com dados, match exaustivo"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 9
+bloco = "Fundamentos"
+titulo = "renomeia-fotos: nome pela data"
+conceitos = "Metadata, chrono, operações em lote"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 10
+bloco = "Fundamentos"
+titulo = "logscan: filtro de stdin linha a linha"
+conceitos = "BufRead, streaming de texto"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 11
+bloco = "Fundamentos"
+titulo = "logscan: parsing sem cópia"
+conceitos = "Lifetimes, &str, iteradores"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 12
+bloco = "Fundamentos"
+titulo = "revisão: refatorar os dias 1–11"
+conceitos = "Generics, traits, drill de leitura"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 13
+bloco = "Terminal e teclado"
+titulo = "pomodoro: timer no terminal"
+conceitos = "std::time, loops, Duration"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 14
+bloco = "Terminal e teclado"
+titulo = "pomodoro: atalhos de teclado"
+conceitos = "crossterm, raw mode, eventos"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 15
+bloco = "Terminal e teclado"
+titulo = "pomodoro: interface TUI"
+conceitos = "ratatui, layout, estado da tela"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 16
+bloco = "Terminal e teclado"
+titulo = "gitdash: status de todos os repos"
+conceitos = "std::process::Command, saída de processos"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 17
+bloco = "Terminal e teclado"
+titulo = "gitdash: TUI navegável"
+conceitos = "Máquina de estados, eventos"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 18
+bloco = "Terminal e teclado"
+titulo = "clipboard: histórico da área de transferência"
+conceitos = "arboard, polling, persistência"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 19
+bloco = "Terminal e teclado"
+titulo = "sinais: encerramento limpo com Ctrl+C"
+conceitos = "signal-hook, Drop, RAII"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 20
+bloco = "Terminal e teclado"
+titulo = "trilha v2: melhorar a própria CLI"
+conceitos = "Testes de CLI (assert_cmd), refatoração"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 21
+bloco = "Concorrência e paralelismo"
+titulo = "hash paralelo com threads"
+conceitos = "std::thread, join, move"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 22
+bloco = "Concorrência e paralelismo"
+titulo = "pipeline produtor e consumidor"
+conceitos = "mpsc, channels"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 23
+bloco = "Concorrência e paralelismo"
+titulo = "estado compartilhado e deadlock proposital"
+conceitos = "Arc, Mutex, RwLock, Send e Sync"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 24
+bloco = "Concorrência e paralelismo"
+titulo = "dupfind com rayon + benchmark"
+conceitos = "rayon, hyperfine, medir antes de otimizar"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 25
+bloco = "Concorrência e paralelismo"
+titulo = "healthcheck dos teus sites em paralelo"
+conceitos = "tokio, reqwest, join_all"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 26
+bloco = "Concorrência e paralelismo"
+titulo = "timeouts e retry com backoff"
+conceitos = "tokio::time, backoff exponencial"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 27
+bloco = "Concorrência e paralelismo"
+titulo = "backup automático ao salvar"
+conceitos = "notify, eventos de arquivo"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 28
+bloco = "Concorrência e paralelismo"
+titulo = "cancelamento e shutdown gracioso"
+conceitos = "select!, CancellationToken"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 29
+bloco = "Banco de dados"
+titulo = "estudo-db: horas de estudo no SQLite"
+conceitos = "rusqlite, SQL"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 30
+bloco = "Banco de dados"
+titulo = "migrações e transações"
+conceitos = "Migrations, ACID na prática"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 31
+bloco = "Banco de dados"
+titulo = "sqlx async com queries checadas"
+conceitos = "sqlx, pool de conexões"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 32
+bloco = "Banco de dados"
+titulo = "índices: medir uma consulta lenta"
+conceitos = "EXPLAIN, índices"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 33
+bloco = "Banco de dados"
+titulo = "importar e exportar CSV em streaming"
+conceitos = "csv, memória constante"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 34
+bloco = "Banco de dados"
+titulo = "estatísticas dos 120 dias pelo git log"
+conceitos = "Processos + banco + relatório"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 35
+bloco = "Protocolos"
+titulo = "TCP: servidor echo"
+conceitos = "std::net, sockets"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 36
+bloco = "Protocolos"
+titulo = "TCP: chat com vários clientes"
+conceitos = "tokio, broadcast, desconexão"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 37
+bloco = "Protocolos"
+titulo = "framing: protocolo binário com tamanho"
+conceitos = "Length-prefix, bytes"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 38
+bloco = "Protocolos"
+titulo = "UDP: cliente DNS montando o pacote"
+conceitos = "Bytes na mão, big-endian"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 39
+bloco = "Protocolos"
+titulo = "UDP: ler a resposta DNS"
+conceitos = "Parsing binário, compressão de nomes"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 40
+bloco = "Protocolos"
+titulo = "scanner das portas da tua máquina"
+conceitos = "TCP connect, concorrência limitada"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 41
+bloco = "Protocolos"
+titulo = "HTTP/1.1 na mão: parser de request"
+conceitos = "Parsing de protocolo texto"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 42
+bloco = "Protocolos"
+titulo = "HTTP/1.1: respostas e keep-alive"
+conceitos = "Content-Length, chunked, limites"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 43
+bloco = "Protocolos"
+titulo = "HTTP: servidor de arquivos estáticos"
+conceitos = "MIME, caminhos seguros"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 44
+bloco = "Protocolos"
+titulo = "WebSocket do zero: handshake"
+conceitos = "SHA-1, base64, upgrade"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 45
+bloco = "Protocolos"
+titulo = "WebSocket: frames, máscara e ping"
+conceitos = "Bits e bytes de um frame"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 46
+bloco = "Protocolos"
+titulo = "WebSocket: live-reload das tuas notas"
+conceitos = "Juntando notify + WebSocket"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 47
+bloco = "Protocolos"
+titulo = "HTTPS com rustls"
+conceitos = "TLS na prática, certificados"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 48
+bloco = "Protocolos"
+titulo = "revisão: code review de protocolo"
+conceitos = "Drill cronometrado"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 49
+bloco = "APIs e backend"
+titulo = "API REST do rastreador de estudo"
+conceitos = "axum, rotas, extractors"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 50
+bloco = "APIs e backend"
+titulo = "validação e erros → status HTTP"
+conceitos = "thiserror, IntoResponse"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 51
+bloco = "APIs e backend"
+titulo = "autenticação com JWT"
+conceitos = "jsonwebtoken, middleware"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 52
+bloco = "APIs e backend"
+titulo = "request id e tracing"
+conceitos = "tower, tracing, spans"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 53
+bloco = "APIs e backend"
+titulo = "rate limit com token bucket"
+conceitos = "Middleware próprio, 429"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 54
+bloco = "APIs e backend"
+titulo = "cache com TTL e LRU"
+conceitos = "moka, invalidação"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 55
+bloco = "APIs e backend"
+titulo = "pricesvc: o Drill B corrigido"
+conceitos = "Timeouts, join_all, sem lock em I/O"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 56
+bloco = "APIs e backend"
+titulo = "ingestão de 1 GB com backpressure"
+conceitos = "Canal limitado, memória constante"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 57
+bloco = "APIs e backend"
+titulo = "SSE e WebSocket com axum"
+conceitos = "Streaming para o cliente"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 58
+bloco = "APIs e backend"
+titulo = "testes de integração e carga"
+conceitos = "reqwest em testes, oha"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 59
+bloco = "APIs e backend"
+titulo = "Docker multi-stage e CI"
+conceitos = "Imagem pequena, pipeline"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 60
+bloco = "APIs e backend"
+titulo = "métricas e P99"
+conceitos = "Prometheus, histogramas"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 61
+bloco = "Blockchain backend"
+titulo = "assinatura ed25519"
+conceitos = "Hash, chave pública, assinar e verificar"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 62
+bloco = "Blockchain backend"
+titulo = "base58 do zero e endereços Solana"
+conceitos = "Codificação, checksums"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 63
+bloco = "Blockchain backend"
+titulo = "carteira de linha de comando"
+conceitos = "Gerar e guardar chave com segurança"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 64
+bloco = "Blockchain backend"
+titulo = "cliente JSON-RPC na mão"
+conceitos = "getBalance, getSlot, serde"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 65
+bloco = "Blockchain backend"
+titulo = "RPC confiável: retry e fallback"
+conceitos = "Vários provedores, rate limit"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 66
+bloco = "Blockchain backend"
+titulo = "montar e assinar uma transferência"
+conceitos = "solana-sdk, blockhash"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 67
+bloco = "Blockchain backend"
+titulo = "confirmação e finalidade"
+conceitos = "processed, confirmed, finalized"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 68
+bloco = "Blockchain backend"
+titulo = "eventos on-chain em streaming"
+conceitos = "WebSocket do RPC, logsSubscribe"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 69
+bloco = "Blockchain backend"
+titulo = "indexador v1: eventos no banco"
+conceitos = "Decodificar eventos, sqlx"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 70
+bloco = "Blockchain backend"
+titulo = "indexador: reconexão e backfill"
+conceitos = "Idempotência, checkpoint"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 71
+bloco = "Blockchain backend"
+titulo = "indexador: forks e reorg"
+conceitos = "Reprocessar sem duplicar"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 72
+bloco = "Blockchain backend"
+titulo = "API sobre o indexador"
+conceitos = "axum + cache"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 73
+bloco = "Blockchain backend"
+titulo = "Ethereum: logs e nonce"
+conceitos = "alloy, JSON-RPC, eventos"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 74
+bloco = "Blockchain backend"
+titulo = "depósitos de exchange"
+conceitos = "Confirmações, crédito idempotente"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 75
+bloco = "Blockchain backend"
+titulo = "saques: fila e taxas"
+conceitos = "Nonce, priority fees, retentativa"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 76
+bloco = "Blockchain backend"
+titulo = "gateway de RPC"
+conceitos = "Cache, balanceamento, failover"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 77
+bloco = "Blockchain backend"
+titulo = "gestão de chaves"
+conceitos = "KMS e HSM em conceito, separar quem assina"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 78
+bloco = "Blockchain backend"
+titulo = "monitor de carteiras com alertas"
+conceitos = "Streaming + regras + notificação"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 79
+bloco = "Blockchain backend"
+titulo = "revisão: system design de indexador"
+conceitos = "Desenho + defesa oral"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 80
+bloco = "Blockchain backend"
+titulo = "revisão: code review de serviço Web3"
+conceitos = "Drill cronometrado"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 81
+bloco = "Programas Anchor"
+titulo = "Anchor: programa contador"
+conceitos = "Setup, IDL, testes"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 82
+bloco = "Programas Anchor"
+titulo = "contas e espaço"
+conceitos = "Discriminator, InitSpace"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 83
+bloco = "Programas Anchor"
+titulo = "PDAs e seeds"
+conceitos = "Endereços derivados, bump"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 84
+bloco = "Programas Anchor"
+titulo = "cofre: o Drill C corrigido"
+conceitos = "has_one, seeds por usuário"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 85
+bloco = "Programas Anchor"
+titulo = "cofre: um teste por ataque"
+conceitos = "Testes de segurança"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 86
+bloco = "Programas Anchor"
+titulo = "erros próprios e eventos"
+conceitos = "error_code, emit!"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 87
+bloco = "Programas Anchor"
+titulo = "CPI com o System Program"
+conceitos = "CpiContext, invoke"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 88
+bloco = "Programas Anchor"
+titulo = "tokens SPL e ATA"
+conceitos = "Mint, contas de token"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 89
+bloco = "Programas Anchor"
+titulo = "escrow: criar o acordo"
+conceitos = "PDA dono do cofre"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 90
+bloco = "Programas Anchor"
+titulo = "escrow: troca e cancelamento"
+conceitos = "new_with_signer, close"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 91
+bloco = "Programas Anchor"
+titulo = "leilão: lances em token"
+conceitos = "Estado, validações"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 92
+bloco = "Programas Anchor"
+titulo = "leilão: prazos e encerramento"
+conceitos = "Clock, close, casos de borda"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 93
+bloco = "Programas Anchor"
+titulo = "indexar o leilão"
+conceitos = "Liga Anchor ao indexador"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 94
+bloco = "Programas Anchor"
+titulo = "guarded wallet: política on-chain"
+conceitos = "Limites por período, allowlist"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 95
+bloco = "Programas Anchor"
+titulo = "guarded wallet: agente que respeita a política"
+conceitos = "IA + Web3"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 96
+bloco = "Programas Anchor"
+titulo = "checklist de auditoria nos teus programas"
+conceitos = "Revisão de segurança"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 97
+bloco = "Sistemas"
+titulo = "log append-only (WAL)"
+conceitos = "fsync, escrita durável"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 98
+bloco = "Sistemas"
+titulo = "KV store: índice em memória"
+conceitos = "Modelo Bitcask"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 99
+bloco = "Sistemas"
+titulo = "KV store: sobreviver ao kill -9"
+conceitos = "Recuperação após crash"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 100
+bloco = "Sistemas"
+titulo = "KV store: compactação"
+conceitos = "Reescrita segura"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 101
+bloco = "Sistemas"
+titulo = "cache LRU do zero"
+conceitos = "Lista + mapa, slab de índices"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 102
+bloco = "Sistemas"
+titulo = "fila estilo Kafka: segmentos"
+conceitos = "Log particionado"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 103
+bloco = "Sistemas"
+titulo = "fila: offsets e consumer groups"
+conceitos = "At-least-once"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 104
+bloco = "Sistemas"
+titulo = "gRPC com tonic"
+conceitos = "Protobuf, streaming"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 105
+bloco = "Sistemas"
+titulo = "profiling com flamegraph"
+conceitos = "Achar o gargalo"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 106
+bloco = "Sistemas"
+titulo = "menos alocação, zero-copy"
+conceitos = "Bytes, criterion"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 107
+bloco = "Sistemas"
+titulo = "unsafe e FFI básico"
+conceitos = "Chamar C, invariantes"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 108
+bloco = "Sistemas"
+titulo = "revisão: system design de sistemas"
+conceitos = "Desenho + defesa oral"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 109
+bloco = "Capstone e open source"
+titulo = "capstone: arquitetura e escopo"
+conceitos = "Diagrama, decisões"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 110
+bloco = "Capstone e open source"
+titulo = "capstone: programa do leilão final"
+conceitos = "Anchor"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 111
+bloco = "Capstone e open source"
+titulo = "capstone: indexador final"
+conceitos = "Streaming + banco"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 112
+bloco = "Capstone e open source"
+titulo = "capstone: API final"
+conceitos = "axum, cache, rate limit"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 113
+bloco = "Capstone e open source"
+titulo = "capstone: front simples"
+conceitos = "Integração ponta a ponta"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 114
+bloco = "Capstone e open source"
+titulo = "capstone: deploy na devnet"
+conceitos = "Docker, CI, link público"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 115
+bloco = "Capstone e open source"
+titulo = "open source: compilar o Zed e achar a issue"
+conceitos = "Ler codebase grande"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 116
+bloco = "Capstone e open source"
+titulo = "open source: o fix"
+conceitos = "Reproduzir, corrigir, testar"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 117
+bloco = "Capstone e open source"
+titulo = "open source: abrir o PR"
+conceitos = "Descrição, review, ajustes"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 118
+bloco = "Capstone e open source"
+titulo = "mock: code review de entrevista"
+conceitos = "Cronometrado, em inglês"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 119
+bloco = "Capstone e open source"
+titulo = "mock: system design de entrevista"
+conceitos = "Cronometrado, em inglês"
+pasta = ""
+status = "pendente"
+data = ""
+
+[[dia]]
+n = 120
+bloco = "Capstone e open source"
+titulo = "vitrine: README do perfil e post dos 120 dias"
+conceitos = "Contar a história"
+pasta = ""
+status = "pendente"
+data = ""

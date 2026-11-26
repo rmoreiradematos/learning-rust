@@ -12,6 +12,10 @@ jobs:
         with:
           components: clippy, rustfmt
       - uses: Swatinem/rust-cache@v2
-      - run: cargo fmt --all --check
-      - run: cargo clippy --all-targets -- -D warnings
-      - run: cargo test --all
+      - name: trilha (a própria CLI)
+        run: |
+          cargo fmt -p trilha --check
+          cargo clippy -p trilha --all-targets -- -D warnings
+          cargo test -p trilha
+      - name: dias concluídos
+        run: cargo run -q -p trilha -- ci
